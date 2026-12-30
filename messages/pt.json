@@ -32,7 +32,7 @@
     "featured": {
       "eyebrow": "Projetos em destaque",
       "title": "Trabalhos selecionados",
-      "description": "Duas aplicações completas que mostram front-end, back-end e decisões de arquitetura na prática.",
+      "description": "Três aplicações completas que mostram front-end, back-end e decisões de arquitetura na prática.",
       "cta": "Ver todos os projetos"
     },
     "approach": {
@@ -73,7 +73,7 @@
       "languagesLabel": "Idiomas",
       "location": "João Pessoa, PB",
       "currentRole": "Full Stack na Bloco Construções",
-      "languages": "Português nativo · Inglês básico (leitura técnica)"
+      "languages": "Português nativo · Inglês básico (leitura técnica), em estudo"
     },
     "experience": {
       "eyebrow": "Experiência",
@@ -107,9 +107,15 @@
     },
     "education": {
       "eyebrow": "Formação",
-      "title": "Formação acadêmica",
+      "title": "Formação e certificações",
       "certificates": "Ver certificados",
+      "credential": "Ver credencial",
       "items": {
+        "aws": {
+          "degree": "AWS Certified AI Practitioner",
+          "school": "Amazon Web Services",
+          "period": "Dez 2026 · válida até dez 2029"
+        },
         "unipe": {
           "degree": "Formado em Sistemas para Internet",
           "school": "Unipê",
@@ -136,15 +142,14 @@
         "frontend": "Front-end",
         "backend": "Back-end e dados",
         "quality": "Arquitetura e qualidade",
-        "tools": "Ferramentas e métodos",
-        "learning": "Em aprofundamento"
+        "tools": "Ferramentas e métodos"
       }
     }
   },
   "projects": {
     "eyebrow": "Projetos",
     "title": "Projetos que mostram como eu construo software.",
-    "description": "Ordenados por relevância. Os dois primeiros são aplicações completas; os demais são testes técnicos, uma landing page, APIs e trabalhos acadêmicos, todos com código aberto.",
+    "description": "Ordenados por relevância. Os três primeiros são aplicações completas; os demais são testes técnicos, uma landing page, APIs e trabalhos acadêmicos, todos com código aberto.",
     "featuredLabel": "Em destaque",
     "othersTitle": "Outros projetos",
     "moreTitle": "Mais no GitHub",
@@ -166,6 +171,17 @@
       "academic": "Trabalho acadêmico"
     },
     "items": {
+      "readex": {
+        "title": "Readex",
+        "tagline": "Plataforma de leitura com comunidade de leitores e recursos de IA.",
+        "description": "Web app para ler clássicos em domínio público, acompanhar metas, publicar resenhas e seguir outros leitores. Começou como trabalho acadêmico em dupla, com protótipo no Figma criado pelo meu colega, e depois evoluiu com IA, leitura offline e reforço de segurança.",
+        "highlights": {
+          "h1": "Readex AI com Gemini: recomendações, perfil literário e assistente, executados no servidor, com respostas validadas e limites de uso.",
+          "h2": "Leitor com textos do Project Gutenberg, tradução do inglês para o português e livros baixados para ler offline no PWA.",
+          "h3": "API em camadas com JWT, validação por JSON Schema, limite de requisições e acesso restrito ao dono dos dados.",
+          "h4": "Busca no Google Books com Open Library como reserva e testes com Vitest no front-end e no back-end."
+        }
+      },
       "techstation": {
         "title": "TechStation E-commerce",
         "tagline": "Loja virtual de hardware de alta performance e setups completos.",
@@ -281,7 +297,7 @@
     },
     "projects": {
       "title": "Projetos",
-      "description": "E-commerce, sistema de gestão, APIs REST e testes técnicos desenvolvidos por Nielson Gomes com React, Next.js, Node.js e Java."
+      "description": "Plataforma de leitura com IA, e-commerce, sistema de gestão, APIs REST e testes técnicos desenvolvidos por Nielson Gomes com React, Next.js, Vue, Node.js e Java."
     },
     "contact": {
       "title": "Contato",
