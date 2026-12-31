@@ -5,7 +5,7 @@ import { renderTechIcon } from "@/components/TechChip/icons";
 import { site, skillGroups } from "@/data";
 
 const experienceItems = [
-  { key: "bloco", bullets: 5, current: true },
+  { key: "bloco", bullets: 6, current: true },
   { key: "unipe", bullets: 4, current: false },
 ] as const;
 

@@ -37,5 +37,5 @@ export const skillGroups: { key: SkillGroupKey; items: string[] }[] = [
     ],
   },
   { key: "quality", items: ["Layered architecture", "Clean Code", "Testing", "Vitest", "OpenAPI"] },
-  { key: "tools", items: ["Git", "GitHub", "GitLab", "Docker", "Scrum", "Trello"] },
+  { key: "tools", items: ["Git", "GitHub", "GitLab", "Docker", "n8n", "RPA", "Scrum", "Trello"] },
 ];

@@ -88,8 +88,9 @@
             "b1": "Develop and maintain internal systems and PWAs for different areas of the company, from requirements gathering to deployment, with React, Next.js, TypeScript, Node.js and PostgreSQL/Supabase.",
             "b2": "Built AI-powered payslip splitting: the user uploads a single PDF, the AI identifies each employee and every document goes to the right person for e-signature.",
             "b3": "Built AI-generated payment reminders, delivered via WhatsApp.",
-            "b4": "Took part in an AI-powered help desk that rewrites requests in technical language, prioritizes them and flags similar tickets, and in automated reading of certificates, receipts and bank statements.",
-            "b5": "Implement authentication, roles, permissions and Row Level Security, following security and LGPD (Brazilian data protection law) best practices."
+            "b4": "Developed an RPA robot, with an n8n workflow, that reads payment receipts in PDF, finds the matching bill in the ERP and attaches the file. Anything it cannot confirm goes to the team for review.",
+            "b5": "Took part in an AI-powered help desk that rewrites requests in technical language, prioritizes them and flags similar tickets, and in automated reading of certificates, receipts and bank statements.",
+            "b6": "Implement authentication, roles, permissions and Row Level Security, following security and LGPD (Brazilian data protection law) best practices."
           }
         },
         "unipe": {

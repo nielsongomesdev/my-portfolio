@@ -88,8 +88,9 @@
             "b1": "Desenvolvo e mantenho sistemas internos e PWAs para diferentes áreas da empresa, do levantamento de requisitos à implantação, com React, Next.js, TypeScript, Node.js e PostgreSQL/Supabase.",
             "b2": "Criei a separação automática de contracheques com IA: o usuário envia um único PDF, a IA identifica cada colaborador e cada documento segue para a assinatura eletrônica da pessoa certa.",
             "b3": "Criei lembretes de pagamento gerados por IA, com envio por WhatsApp.",
-            "b4": "Participei da central de chamados com IA, que reescreve pedidos em linguagem técnica, prioriza e aponta chamados parecidos, e da leitura automática de certidões, comprovantes e extratos.",
-            "b5": "Implemento autenticação, perfis, permissões e Row Level Security, seguindo boas práticas de segurança e da LGPD."
+            "b4": "Desenvolvi um robô de RPA, com fluxo em n8n, que lê comprovantes de pagamento em PDF, encontra o título correspondente no ERP e anexa o arquivo. O que ele não consegue confirmar vai para a equipe conferir.",
+            "b5": "Participei da central de chamados com IA, que reescreve pedidos em linguagem técnica, prioriza e aponta chamados parecidos, e da leitura automática de certidões, comprovantes e extratos.",
+            "b6": "Implemento autenticação, perfis, permissões e Row Level Security, seguindo boas práticas de segurança e da LGPD."
           }
         },
         "unipe": {
