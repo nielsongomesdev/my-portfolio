@@ -1,4 +1,5 @@
 export type ProjectKey =
+  | "readex"
   | "techstation"
   | "mfrp"
   | "githubSearch"
@@ -24,6 +25,28 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    key: "readex",
+    type: "product",
+    tier: "featured",
+    techs: [
+      "Vue 3",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "PWA",
+      "Node.js",
+      "Fastify",
+      "Prisma",
+      "PostgreSQL",
+      "Google Gemini",
+      "Vitest",
+    ],
+    highlights: 4,
+    liveUrl: "https://readex-app.vercel.app/",
+    githubUrl: "https://github.com/nielsongomesdev/Readex-app",
+    image: { src: "/readex.png", width: 1600, height: 743 },
+  },
   {
     key: "techstation",
     type: "product",

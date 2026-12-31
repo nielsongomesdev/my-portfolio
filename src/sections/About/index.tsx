@@ -1,6 +1,7 @@
 import { ArrowUpRight, Briefcase, GraduationCap, Languages, MapPin } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Eyebrow, ProfilePhoto, Reveal, Rise, SectionHeading, TechList } from "@/components";
+import { renderTechIcon } from "@/components/TechChip/icons";
 import { site, skillGroups } from "@/data";
 
 const experienceItems = [
@@ -9,9 +10,10 @@ const experienceItems = [
 ] as const;
 
 const educationItems = [
+  { key: "aws", brand: "AWS", href: site.awsCredential, linkKey: "credential" },
   { key: "unipe" },
   { key: "descomplica" },
-  { key: "devquest", href: site.certificates },
+  { key: "devquest", href: site.certificates, linkKey: "certificates" },
 ] as const;
 
 const facts = [
@@ -113,7 +115,7 @@ export function About() {
             <SectionHeading eyebrow={t("education.eyebrow")} title={t("education.title")} />
           </Reveal>
 
-          <ul className="grid gap-4 lg:col-span-8 md:grid-cols-3">
+          <ul className="grid gap-4 lg:col-span-8 sm:grid-cols-2">
             {educationItems.map((item, index) => (
               <Reveal
                 key={item.key}
@@ -122,7 +124,13 @@ export function About() {
                 delay={index * 0.08}
                 className="flex flex-col gap-4 rounded-2xl border border-border bg-bg-elevated p-6"
               >
-                <GraduationCap size={20} aria-hidden="true" className="text-accent" />
+                <span className="flex h-6 items-center">
+                  {"brand" in item ? (
+                    renderTechIcon(item.brand, 30)
+                  ) : (
+                    <GraduationCap size={20} aria-hidden="true" className="text-accent" />
+                  )}
+                </span>
                 <div className="flex flex-col gap-1">
                   <h3 className="font-semibold tracking-tight">{t(`education.items.${item.key}.degree`)}</h3>
                   <p className="text-sm text-fg-muted">{t(`education.items.${item.key}.school`)}</p>
@@ -134,9 +142,9 @@ export function About() {
                       href={item.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-fg-muted transition-colors hover:text-fg"
+                      className="inline-flex min-h-6 items-center gap-1 text-fg-muted transition-colors hover:text-fg"
                     >
-                      {t("education.certificates")}
+                      {t(`education.${item.linkKey}`)}
                       <span className="sr-only"> ({tc("newTab")})</span>
                       <ArrowUpRight size={13} aria-hidden="true" />
                     </a>

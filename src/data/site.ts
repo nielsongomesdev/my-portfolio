@@ -6,6 +6,7 @@ export const site = {
   github: "https://github.com/nielsongomesdev",
   linkedin: "https://linkedin.com/in/nielsongomesdev",
   certificates: "https://www.linkedin.com/in/nielsongomesdev/details/certifications/",
+  awsCredential: "https://www.credly.com/badges/c75cf850-8b7f-4a50-8167-9d8688174f1c/public_url",
   cv: "/curriculo.pdf",
   city: "João Pessoa",
   region: "PB",
@@ -14,11 +15,11 @@ export const site = {
   almaMater: "Centro Universitário de João Pessoa (Unipê)",
 } as const;
 
-export type SkillGroupKey = "languages" | "frontend" | "backend" | "quality" | "tools" | "learning";
+export type SkillGroupKey = "languages" | "frontend" | "backend" | "quality" | "tools";
 
 export const skillGroups: { key: SkillGroupKey; items: string[] }[] = [
   { key: "languages", items: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"] },
-  { key: "frontend", items: ["React", "Next.js", "Tailwind CSS", "PWA", "Radix UI", "React Hook Form", "Zod", "Figma"] },
+  { key: "frontend", items: ["React", "Next.js", "Vue", "Tailwind CSS", "PWA", "Radix UI", "React Hook Form", "Zod", "Figma"] },
   {
     key: "backend",
     items: [
@@ -37,5 +38,4 @@ export const skillGroups: { key: SkillGroupKey; items: string[] }[] = [
   },
   { key: "quality", items: ["Layered architecture", "Clean Code", "Testing", "Vitest", "OpenAPI"] },
   { key: "tools", items: ["Git", "GitHub", "GitLab", "Docker", "Scrum", "Trello"] },
-  { key: "learning", items: ["AWS"] },
 ];

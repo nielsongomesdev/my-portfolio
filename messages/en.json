@@ -32,7 +32,7 @@
     "featured": {
       "eyebrow": "Featured projects",
       "title": "Selected work",
-      "description": "Two complete applications that show front-end, back-end and architecture decisions in practice.",
+      "description": "Three complete applications that show front-end, back-end and architecture decisions in practice.",
       "cta": "View all projects"
     },
     "approach": {
@@ -73,7 +73,7 @@
       "languagesLabel": "Languages",
       "location": "João Pessoa, Brazil",
       "currentRole": "Full Stack at Bloco Construções",
-      "languages": "Portuguese (native) · English (basic, technical reading)"
+      "languages": "Portuguese (native) · English (basic, technical reading; currently studying)"
     },
     "experience": {
       "eyebrow": "Experience",
@@ -107,9 +107,15 @@
     },
     "education": {
       "eyebrow": "Education",
-      "title": "Academic background",
+      "title": "Education and certifications",
       "certificates": "View certificates",
+      "credential": "View credential",
       "items": {
+        "aws": {
+          "degree": "AWS Certified AI Practitioner",
+          "school": "Amazon Web Services",
+          "period": "Dec 2026 · valid until Dec 2029"
+        },
         "unipe": {
           "degree": "Graduated in Internet Systems",
           "school": "Unipê",
@@ -136,15 +142,14 @@
         "frontend": "Front-end",
         "backend": "Back-end and data",
         "quality": "Architecture and quality",
-        "tools": "Tools and methods",
-        "learning": "Currently deepening"
+        "tools": "Tools and methods"
       }
     }
   },
   "projects": {
     "eyebrow": "Projects",
     "title": "Projects that show how I build software.",
-    "description": "Ordered by relevance. The first two are complete applications; the rest are technical tests, a landing page, APIs and academic work, all with open source code.",
+    "description": "Ordered by relevance. The first three are complete applications; the rest are technical tests, a landing page, APIs and academic work, all with open source code.",
     "featuredLabel": "Featured",
     "othersTitle": "Other projects",
     "moreTitle": "More on GitHub",
@@ -166,6 +171,17 @@
       "academic": "Academic project"
     },
     "items": {
+      "readex": {
+        "title": "Readex",
+        "tagline": "Reading platform with a community of readers and AI features.",
+        "description": "Web app to read public domain classics, track goals, publish reviews and follow other readers. It started as a two-person academic project, with a Figma prototype created by my teammate, and later evolved with AI, offline reading and stronger security.",
+        "highlights": {
+          "h1": "Readex AI with Gemini: recommendations, literary profile and assistant, running on the server with validated responses and usage limits.",
+          "h2": "Reader with Project Gutenberg texts, English to Portuguese translation and books downloaded for offline reading in the PWA.",
+          "h3": "Layered API with JWT, JSON Schema validation, rate limiting and access restricted to each data owner.",
+          "h4": "Google Books search with Open Library as a fallback and Vitest tests on the front end and back end."
+        }
+      },
       "techstation": {
         "title": "TechStation E-commerce",
         "tagline": "Online store for high-performance hardware and complete setups.",
@@ -281,7 +297,7 @@
     },
     "projects": {
       "title": "Projects",
-      "description": "E-commerce, management system, REST APIs and technical tests built by Nielson Gomes with React, Next.js, Node.js and Java."
+      "description": "AI-powered reading platform, e-commerce, management system, REST APIs and technical tests built by Nielson Gomes with React, Next.js, Vue, Node.js and Java."
     },
     "contact": {
       "title": "Contact",
