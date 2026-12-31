@@ -47,48 +47,6 @@ src/utils/           utilitários
 src/proxy.ts         middleware do next-intl (redirecionamento por idioma)
 ```
 
-## Como rodar localmente
-
-Requer **Node.js 20.9 ou mais recente** (exigência do Next.js 16).
-
-1. Instale as dependências:
-
-   ```bash
-   npm install
-   ```
-
-2. Crie um arquivo `.env.local` com as variáveis do EmailJS. **As quatro são obrigatórias**; se alguma faltar, o formulário de contato responde com erro 503.
-
-   ```
-   EMAILJS_SERVICE_ID=
-   EMAILJS_TEMPLATE_ID=
-   EMAILJS_PUBLIC_KEY=
-   EMAILJS_PRIVATE_KEY=
-   ```
-
-3. Inicie o servidor de desenvolvimento:
-
-   ```bash
-   npm run dev
-   ```
-
-4. Acesse a URL exibida no terminal (por padrão `http://localhost:3000`).
-
-### Configurando o EmailJS
-
-O envio é feito pelo servidor (`src/app/api/route.ts`), não pelo navegador. No painel do EmailJS:
-
-- Em **Account → Security**, ative **Allow EmailJS API for non-browser applications** e **Use Private Key**. Sem isso, o EmailJS recusa o envio.
-- No template de e-mail, use as variáveis `{{user_name}}`, `{{user_email}}`, `{{subject}}` e `{{message}}`.
-
-## Scripts
-
-- `npm run dev`: servidor de desenvolvimento
-- `npm run build`: build de produção (com `postbuild` para a Vercel, veja [Deploy](#deploy))
-- `npm run start`: serve o build de produção
-- `npm run lint`: ESLint
-- `npx tsc --noEmit`: checagem de tipos
-
 ## Atualizando conteúdo
 
 - **Projetos**: dados estruturados em `src/data/projects.ts`; textos em `messages/pt.json` e `messages/en.json` (`projects.items`).
@@ -108,7 +66,7 @@ A foto aparece em três lugares (topo da home, avatares e imagem de compartilham
 
 O site é publicado na **Vercel** a partir do branch `main`.
 
-- Cadastre as quatro variáveis do EmailJS em **Project Settings → Environment Variables**.
+- As variáveis do EmailJS (`EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`, `EMAILJS_PUBLIC_KEY` e `EMAILJS_PRIVATE_KEY`) ficam em **Project Settings → Environment Variables**.
 - O `vercel.json` instala com `npm ci`, então o `package-lock.json` precisa estar em dia com o `package.json`.
 - O script `postbuild` cria `.next/server/middleware.js.nft.json`, arquivo que o build da Vercel procura. Não remova sem testar um deploy.
 
