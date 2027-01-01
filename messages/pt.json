@@ -164,7 +164,15 @@
       "stack": "Stack",
       "imageAlt": "Captura de tela do projeto {name}",
       "gallery": "Telas do projeto {name}",
-      "galleryShow": "Ver imagem: {caption}"
+      "galleryShow": "Ver imagem: {caption}",
+      "demoAccess": "Acesso de demonstração",
+      "demoUser": "Usuário",
+      "demoPassword": "Senha",
+      "demoNote": "Os dados são de exemplo e podem ser alterados por outros visitantes."
+    },
+    "demoRoles": {
+      "manager": "Gestor",
+      "employee": "Funcionário"
     },
     "types": {
       "product": "Aplicação completa",
@@ -213,7 +221,7 @@
       "mfrp": {
         "title": "MFRP · Gestão de lanchonete",
         "tagline": "Sistema de pedidos, caixa e administração para uma lanchonete.",
-        "description": "Aplicação autenticada para gerenciar pedidos, controlar o caixa e administrar o negócio em um painel próprio. O código é privado e o acesso é restrito aos usuários da lanchonete.",
+        "description": "Aplicação autenticada para gerenciar pedidos, controlar o caixa e administrar o negócio em um painel próprio. O código é privado, mas a aplicação pode ser testada com o acesso de demonstração.",
         "highlights": {
           "h1": "Gerenciamento de pedidos e controle de caixa em um único painel administrativo.",
           "h2": "Interface construída com Next.js e componentes acessíveis do Radix UI.",

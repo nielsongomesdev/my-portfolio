@@ -1,3 +1,4 @@
+import { KeyRound } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { TechList } from "@/components/TechChip";
@@ -111,6 +112,29 @@ export function ProjectCard({
           <p className="text-sm leading-relaxed text-fg-muted sm:text-base">{t(`${item}.description`)}</p>
 
           <ProjectLinks project={project} title={title} size={isFeatured ? "md" : "sm"} className="mt-1" />
+
+          {project.demoAccess && (
+            <div className="mt-1 flex flex-col gap-3 rounded-lg border border-border bg-bg-subtle/50 p-4">
+              <p className={cn(labelClass, "flex items-center gap-2")}>
+                <KeyRound size={13} aria-hidden="true" className="text-accent" />
+                {t("labels.demoAccess")}
+              </p>
+              <ul className="flex flex-col gap-2 font-mono text-sm text-fg-muted">
+                {project.demoAccess.map((account) => (
+                  <li key={account.role} className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                    <span className="w-24 shrink-0 text-fg-subtle">{t(`demoRoles.${account.role}`)}</span>
+                    <span>
+                      {t("labels.demoUser")}: <span className="select-all text-fg">{account.username}</span>
+                    </span>
+                    <span>
+                      {t("labels.demoPassword")}: <span className="select-all text-fg">{account.password}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs leading-relaxed text-fg-subtle">{t("labels.demoNote")}</p>
+            </div>
+          )}
         </div>
 
         <div className="flex flex-col gap-6 lg:border-l lg:border-border lg:pl-10">

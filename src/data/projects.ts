@@ -16,6 +16,8 @@ export type ProjectImage = { src: string; width: number; height: number };
 
 export type ProjectShot = ProjectImage & { key: string };
 
+export type DemoAccount = { role: "manager" | "employee"; username: string; password: string };
+
 export type Project = {
   key: ProjectKey;
   type: ProjectType;
@@ -27,6 +29,7 @@ export type Project = {
   apiGithubUrl?: string;
   image?: ProjectImage;
   gallery?: ProjectShot[];
+  demoAccess?: DemoAccount[];
 };
 
 export const projects: Project[] = [
@@ -93,6 +96,10 @@ export const projects: Project[] = [
     techs: ["Next.js", "React", "TypeScript", "Radix UI", "MongoDB", "Resend"],
     highlights: 3,
     liveUrl: "https://mfrp-ten.vercel.app/login",
+    demoAccess: [
+      { role: "manager", username: "admin", password: "Admin@teste1" },
+      { role: "employee", username: "Robson", password: "Caixa@teste0" },
+    ],
     image: { src: "/mfrp.png", width: 1568, height: 729 },
     gallery: [
       { key: "recipes", src: "/mfrp-receitas.png", width: 1568, height: 729 },
