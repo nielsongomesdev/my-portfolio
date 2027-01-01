@@ -308,7 +308,6 @@
     }
   },
   "footer": {
-    "builtWith": "Feito com Next.js, Tailwind CSS e Motion.",
     "rights": "© {year} Nielson Gomes"
   },
   "notFound": {
