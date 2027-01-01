@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { TechList } from "@/components/TechChip";
 import type { Project } from "@/data";
 import { cn } from "@/utils/cn";
+import { ProjectGallery } from "./ProjectGallery";
 import { ProjectLinks } from "./ProjectLinks";
 
 type ProjectCardProps = {
@@ -28,6 +29,18 @@ export function ProjectCard({
   const highlightKeys = Array.from({ length: project.highlights }, (_, i) => `h${i + 1}`);
   const isFeatured = layout === "featured";
   const Heading = headingLevel;
+  const imageHref = project.liveUrl ?? project.githubUrl;
+  const imageSizes = isFeatured ? "(min-width: 1152px) 1120px, 100vw" : "(min-width: 1024px) 560px, 100vw";
+  const shots = project.image && project.gallery?.length ? [{ key: "cover", ...project.image }, ...project.gallery] : [];
+  const galleryImages = shots.map((shot) => {
+    const caption = t(`${item}.gallery.${shot.key}`);
+    return {
+      src: shot.src,
+      caption,
+      alt: `${title}: ${caption}`,
+      buttonLabel: t("labels.galleryShow", { caption }),
+    };
+  });
 
   return (
     <article
@@ -37,9 +50,19 @@ export function ProjectCard({
         className
       )}
     >
-      {project.image && (
+      {galleryImages.length > 0 && (
+        <ProjectGallery
+          images={galleryImages}
+          href={imageHref}
+          label={t("labels.gallery", { name: title })}
+          sizes={imageSizes}
+          priority={priority}
+        />
+      )}
+
+      {project.image && galleryImages.length === 0 && (
         <a
-          href={project.liveUrl ?? project.githubUrl}
+          href={imageHref}
           target="_blank"
           rel="noopener noreferrer"
           tabIndex={-1}
@@ -50,7 +73,7 @@ export function ProjectCard({
             src={project.image.src}
             alt={t("labels.imageAlt", { name: title })}
             fill
-            sizes={isFeatured ? "(min-width: 1152px) 1120px, 100vw" : "(min-width: 1024px) 560px, 100vw"}
+            sizes={imageSizes}
             priority={priority}
             className="object-cover object-top brightness-[0.82] saturate-[0.9] transition-[transform,filter] duration-700 ease-out-expo group-hover:scale-[1.03] group-hover:brightness-100 group-hover:saturate-100"
           />

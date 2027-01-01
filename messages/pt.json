@@ -162,7 +162,9 @@
       "private": "Código privado",
       "highlights": "Destaques",
       "stack": "Stack",
-      "imageAlt": "Captura de tela do projeto {name}"
+      "imageAlt": "Captura de tela do projeto {name}",
+      "gallery": "Telas do projeto {name}",
+      "galleryShow": "Ver imagem: {caption}"
     },
     "types": {
       "product": "Aplicação completa",
@@ -181,6 +183,13 @@
           "h2": "Leitor com textos do Project Gutenberg, tradução do inglês para o português e livros baixados para ler offline no PWA.",
           "h3": "API em camadas com JWT, validação por JSON Schema, limite de requisições e acesso restrito ao dono dos dados.",
           "h4": "Busca no Google Books com Open Library como reserva e testes com Vitest no front-end e no back-end."
+        },
+        "gallery": {
+          "cover": "Tela inicial",
+          "shelf": "Estante com os livros do usuário",
+          "reader": "Leitor de livros",
+          "mobileLight": "Versão para celular, tema claro",
+          "mobileDark": "Versão para celular, tema escuro"
         }
       },
       "techstation": {
@@ -202,6 +211,13 @@
           "h1": "Gerenciamento de pedidos e controle de caixa em um único painel administrativo.",
           "h2": "Interface construída com Next.js e componentes acessíveis do Radix UI.",
           "h3": "Persistência em MongoDB e envio de e-mails transacionais com Resend."
+        },
+        "gallery": {
+          "cover": "Painel de controle",
+          "recipes": "Receitas com custo e lucro calculados",
+          "cashier": "Caixa com carrinho de venda",
+          "stock": "Estoque com alerta de estoque mínimo",
+          "mobile": "Versão para celular"
         }
       },
       "githubSearch": {
