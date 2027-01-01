@@ -201,6 +201,13 @@
           "h2": "Shipping cost calculation by postal code on the product page and cart persisted in localStorage.",
           "h3": "Sign-in and sign-up forms validated with React Hook Form and Zod.",
           "h4": "Separate API with JWT authentication, transactional orders with price snapshots and OpenAPI docs."
+        },
+        "gallery": {
+          "cover": "Category showcase",
+          "home": "Home screen",
+          "product": "Product page",
+          "cart": "Shopping cart",
+          "mobile": "Mobile version"
         }
       },
       "mfrp": {

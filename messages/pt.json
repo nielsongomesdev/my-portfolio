@@ -201,6 +201,13 @@
           "h2": "Cálculo de frete por CEP na página de produto e carrinho persistido em localStorage.",
           "h3": "Formulários de login e cadastro validados com React Hook Form e Zod.",
           "h4": "API separada com autenticação JWT, pedidos transacionais com snapshot de preço e documentação OpenAPI."
+        },
+        "gallery": {
+          "cover": "Vitrine de categorias",
+          "home": "Tela inicial",
+          "product": "Página de produto",
+          "cart": "Carrinho de compras",
+          "mobile": "Versão para celular"
         }
       },
       "mfrp": {
