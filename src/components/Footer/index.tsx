@@ -6,7 +6,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-border pb-20 md:pb-0">
-      <div className="container-page py-8 font-mono text-xs text-fg-subtle">
+      <div className="container-page py-8 text-center font-mono text-xs text-fg-subtle">
         <p>{t("rights", { year })}</p>
       </div>
     </footer>
