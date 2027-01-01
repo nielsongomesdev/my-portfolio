@@ -164,7 +164,15 @@
       "stack": "Stack",
       "imageAlt": "Screenshot of the {name} project",
       "gallery": "Screens of the {name} project",
-      "galleryShow": "View image: {caption}"
+      "galleryShow": "View image: {caption}",
+      "demoAccess": "Demo access",
+      "demoUser": "User",
+      "demoPassword": "Password",
+      "demoNote": "The data is sample data and may be changed by other visitors."
+    },
+    "demoRoles": {
+      "manager": "Manager",
+      "employee": "Employee"
     },
     "types": {
       "product": "Complete application",
@@ -213,7 +221,7 @@
       "mfrp": {
         "title": "MFRP · Snack bar management",
         "tagline": "Orders, cash register and admin system for a snack bar.",
-        "description": "Authenticated application to manage orders, control the cash register and run the business from its own admin panel. The code is private and access is restricted to the snack bar's users.",
+        "description": "Authenticated application to manage orders, control the cash register and run the business from its own admin panel. The code is private, but the app can be tested with the demo access.",
         "highlights": {
           "h1": "Order management and cash control in a single admin panel.",
           "h2": "Interface built with Next.js and accessible Radix UI components.",
