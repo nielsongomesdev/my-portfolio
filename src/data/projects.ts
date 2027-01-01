@@ -12,6 +12,10 @@ export type ProjectType = "product" | "test" | "landing" | "api" | "academic";
 
 export type ProjectTier = "featured" | "secondary" | "compact";
 
+export type ProjectImage = { src: string; width: number; height: number };
+
+export type ProjectShot = ProjectImage & { key: string };
+
 export type Project = {
   key: ProjectKey;
   type: ProjectType;
@@ -21,7 +25,8 @@ export type Project = {
   liveUrl?: string;
   githubUrl?: string;
   apiGithubUrl?: string;
-  image?: { src: string; width: number; height: number };
+  image?: ProjectImage;
+  gallery?: ProjectShot[];
 };
 
 export const projects: Project[] = [
@@ -46,6 +51,12 @@ export const projects: Project[] = [
     liveUrl: "https://readex-app.vercel.app/",
     githubUrl: "https://github.com/nielsongomesdev/Readex-app",
     image: { src: "/readex.png", width: 1600, height: 743 },
+    gallery: [
+      { key: "shelf", src: "/readex-estante.png", width: 1568, height: 725 },
+      { key: "reader", src: "/readex-leitor.png", width: 1568, height: 725 },
+      { key: "mobileLight", src: "/readex-mobile-claro.png", width: 1600, height: 744 },
+      { key: "mobileDark", src: "/readex-mobile-escuro.png", width: 1600, height: 744 },
+    ],
   },
   {
     key: "techstation",
@@ -76,7 +87,13 @@ export const projects: Project[] = [
     techs: ["Next.js", "React", "TypeScript", "Radix UI", "MongoDB", "Resend"],
     highlights: 3,
     liveUrl: "https://mfrp-ten.vercel.app/login",
-    image: { src: "/mfrp.png", width: 1341, height: 622 },
+    image: { src: "/mfrp.png", width: 1568, height: 729 },
+    gallery: [
+      { key: "recipes", src: "/mfrp-receitas.png", width: 1568, height: 729 },
+      { key: "cashier", src: "/mfrp-caixa.png", width: 1568, height: 729 },
+      { key: "stock", src: "/mfrp-estoque.png", width: 1568, height: 729 },
+      { key: "mobile", src: "/mfrp-mobile.png", width: 1600, height: 744 },
+    ],
   },
   {
     key: "githubSearch",

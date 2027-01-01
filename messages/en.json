@@ -162,7 +162,9 @@
       "private": "Private code",
       "highlights": "Highlights",
       "stack": "Stack",
-      "imageAlt": "Screenshot of the {name} project"
+      "imageAlt": "Screenshot of the {name} project",
+      "gallery": "Screens of the {name} project",
+      "galleryShow": "View image: {caption}"
     },
     "types": {
       "product": "Complete application",
@@ -181,6 +183,13 @@
           "h2": "Reader with Project Gutenberg texts, English to Portuguese translation and books downloaded for offline reading in the PWA.",
           "h3": "Layered API with JWT, JSON Schema validation, rate limiting and access restricted to each data owner.",
           "h4": "Google Books search with Open Library as a fallback and Vitest tests on the front end and back end."
+        },
+        "gallery": {
+          "cover": "Home screen",
+          "shelf": "Shelf with the user's books",
+          "reader": "Book reader",
+          "mobileLight": "Mobile version, light theme",
+          "mobileDark": "Mobile version, dark theme"
         }
       },
       "techstation": {
@@ -202,6 +211,13 @@
           "h1": "Order management and cash control in a single admin panel.",
           "h2": "Interface built with Next.js and accessible Radix UI components.",
           "h3": "MongoDB persistence and transactional emails with Resend."
+        },
+        "gallery": {
+          "cover": "Dashboard",
+          "recipes": "Recipes with calculated cost and profit",
+          "cashier": "Point of sale with the sale cart",
+          "stock": "Inventory with low stock alert",
+          "mobile": "Mobile version"
         }
       },
       "githubSearch": {
