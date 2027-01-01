@@ -78,7 +78,13 @@ export const projects: Project[] = [
     liveUrl: "https://techstation-ecommerce.vercel.app/",
     githubUrl: "https://github.com/nielsongomesdev/techstation-ecommerce",
     apiGithubUrl: "https://github.com/nielsongomesdev/techstation-api",
-    image: { src: "/techstation.png", width: 1342, height: 622 },
+    image: { src: "/techstation.png", width: 1599, height: 744 },
+    gallery: [
+      { key: "home", src: "/techstation-inicio.png", width: 1599, height: 744 },
+      { key: "product", src: "/techstation-produto.png", width: 1599, height: 744 },
+      { key: "cart", src: "/techstation-carrinho.png", width: 1599, height: 744 },
+      { key: "mobile", src: "/techstation-mobile.png", width: 1600, height: 744 },
+    ],
   },
   {
     key: "mfrp",
